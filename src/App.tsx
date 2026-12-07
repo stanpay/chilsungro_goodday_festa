@@ -4,9 +4,14 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
-// Main은 "/"·"/jeju"·"/main"이 모두 가리키는 사실상의 진입 화면이다.
+// Main은 "/jeju"·"/main"이 가리키는 제품 앱 화면이다.
 // 지연 로드하면 초기 진입에 오히려 요청 단계가 하나 늘어나 정적으로 유지한다.
 import Main from "./pages/Main";
+// "/"가 "/about"으로 리다이렉트되므로 회사 페이지가 사이트의 첫 화면이다.
+// 지연 로드하면 빈 Suspense 화면이 첫 페인트가 되어 같은 이유로 정적으로 둔다.
+import AboutLayout from "./pages/About/AboutLayout";
+import AboutPage from "./pages/About/AboutPage";
+import ProjectPage from "./pages/About/ProjectPage";
 import PwaInstallPrompt from "./components/PwaInstallPrompt";
 
 // 진입 직후에는 필요 없는 라우트는 별도 청크로 분리한다
@@ -51,7 +56,11 @@ const App = () => (
         <AnalyticsPageTracker />
         <Suspense fallback={<div className="min-h-screen bg-background" />}>
         <Routes>
-          <Route path="/" element={<Navigate to="/main" replace />} />
+          <Route path="/" element={<Navigate to="/about" replace />} />
+          <Route path="/about" element={<AboutLayout />}>
+            <Route index element={<AboutPage />} />
+            <Route path=":slug" element={<ProjectPage />} />
+          </Route>
           <Route path="/jeju" element={<Main />} />
           <Route path="/main" element={<Main />} />
           <Route path="/landing" element={<LandingPage />} />

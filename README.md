@@ -51,12 +51,22 @@ npm run dev
 
 | 경로 | 설명 |
 |------|------|
-| `/`, `/jeju`, `/main` | 매장 목록·지도 (메인) |
+| `/` | `/about` 으로 리다이렉트 |
+| `/about` | 회사(스테이블 퓨전) 소개·포트폴리오 목록 |
+| `/about/:slug` | 포트폴리오 항목 상세 (`farmassi`, `stan`, `jeju-onedosim`, `ods`, `crustory`) — 없는 slug는 `/about` 으로 |
+| `/jeju`, `/main` | 매장 목록·지도 (제품 앱 메인) |
 | `/location` | 위치 검색·최근 위치 |
 | `/navigate` | 제주여행자센터 안내·길안내 |
 | `/jejuqronedosim` | `/navigate` 로 리다이렉트 (외부 QR·인쇄물 진입용 추정) |
 | `/landing` | 미완성 랜딩 초안 |
 | `/dev-tools-9f3k`, `/filter-legacy-demo`, `/filter-dropdown-legacy-demo` | **개발 전용** — `import.meta.env.DEV` 가드로 프로덕션 빌드에서 제외됨 |
+
+### 포트폴리오 내용 고치기
+
+- 문구·수치: `src/lib/portfolio.ts` 의 `PROJECTS` 배열. 항목을 하나 더하면 목록과 상세 페이지가 함께 생깁니다.
+- 이미지: 원본을 `design-src/portfolio/<slug>/<wide|tall|kiosk|logo>/` 에 넣고 `npm run images:portfolio` 를 실행합니다.
+  `public/portfolio/` 의 WebP와 `src/lib/portfolioImages.gen.ts`(이미지 키 타입)가 다시 만들어집니다. `cwebp`(`brew install webp`)가 필요합니다.
+- 공개 페이지이므로 계약 금액, 개인 연락처, 고객 개인정보가 보이는 화면은 원본 단계에서 빼거나 가립니다.
 
 ## 서버리스 함수 (`/api`)
 

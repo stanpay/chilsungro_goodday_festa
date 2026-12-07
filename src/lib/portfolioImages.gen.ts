@@ -1,0 +1,42 @@
+// 자동 생성 파일 — 직접 수정하지 않는다.
+// 원본은 design-src/portfolio/ 에 두고 `npm run images:portfolio`로 다시 만든다.
+
+export const PORTFOLIO_IMAGES = {
+  "crustory/logo/crustory": { src: "/portfolio/crustory/logo-crustory.svg", srcSet: "", width: 567, height: 79 },
+  "crustory/wide/admin-pizza": { src: "/portfolio/crustory/wide-admin-pizza-1440.webp", srcSet: "/portfolio/crustory/wide-admin-pizza-960.webp 960w, /portfolio/crustory/wide-admin-pizza-1440.webp 1440w", width: 1440, height: 900 },
+  "crustory/wide/admin-products": { src: "/portfolio/crustory/wide-admin-products-1440.webp", srcSet: "/portfolio/crustory/wide-admin-products-960.webp 960w, /portfolio/crustory/wide-admin-products-1440.webp 1440w", width: 1440, height: 900 },
+  "crustory/wide/home": { src: "/portfolio/crustory/wide-home-1920.webp", srcSet: "/portfolio/crustory/wide-home-960.webp 960w, /portfolio/crustory/wide-home-1920.webp 1920w", width: 1920, height: 1200 },
+  "crustory/wide/pizza": { src: "/portfolio/crustory/wide-pizza-1920.webp", srcSet: "/portfolio/crustory/wide-pizza-960.webp 960w, /portfolio/crustory/wide-pizza-1920.webp 1920w", width: 1920, height: 1200 },
+  "crustory/wide/shop": { src: "/portfolio/crustory/wide-shop-1920.webp", srcSet: "/portfolio/crustory/wide-shop-960.webp 960w, /portfolio/crustory/wide-shop-1920.webp 1920w", width: 1920, height: 1200 },
+  "farmassi/logo/farmassi": { src: "/portfolio/farmassi/logo-farmassi-320.webp", srcSet: "", width: 320, height: 72 },
+  "farmassi/tall/alimtalk": { src: "/portfolio/farmassi/tall-alimtalk-960.webp", srcSet: "/portfolio/farmassi/tall-alimtalk-480.webp 480w, /portfolio/farmassi/tall-alimtalk-960.webp 960w", width: 960, height: 1755 },
+  "farmassi/tall/dashboard-mobile": { src: "/portfolio/farmassi/tall-dashboard-mobile-900.webp", srcSet: "/portfolio/farmassi/tall-dashboard-mobile-480.webp 480w, /portfolio/farmassi/tall-dashboard-mobile-900.webp 900w", width: 900, height: 1868 },
+  "farmassi/tall/store-page": { src: "/portfolio/farmassi/tall-store-page-720.webp", srcSet: "/portfolio/farmassi/tall-store-page-480.webp 480w, /portfolio/farmassi/tall-store-page-720.webp 720w", width: 720, height: 1230 },
+  "farmassi/wide/dashboard": { src: "/portfolio/farmassi/wide-dashboard-1920.webp", srcSet: "/portfolio/farmassi/wide-dashboard-960.webp 960w, /portfolio/farmassi/wide-dashboard-1920.webp 1920w", width: 1920, height: 1099 },
+  "farmassi/wide/order-review": { src: "/portfolio/farmassi/wide-order-review-1920.webp", srcSet: "/portfolio/farmassi/wide-order-review-960.webp 960w, /portfolio/farmassi/wide-order-review-1920.webp 1920w", width: 1920, height: 1443 },
+  "jeju-onedosim/kiosk/01-center": { src: "/portfolio/jeju-onedosim/kiosk-01-center-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-01-center-540.webp 540w, /portfolio/jeju-onedosim/kiosk-01-center-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/02-stores": { src: "/portfolio/jeju-onedosim/kiosk-02-stores-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-02-stores-540.webp 540w, /portfolio/jeju-onedosim/kiosk-02-stores-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/03-facilities": { src: "/portfolio/jeju-onedosim/kiosk-03-facilities-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-03-facilities-540.webp 540w, /portfolio/jeju-onedosim/kiosk-03-facilities-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/04-tourism": { src: "/portfolio/jeju-onedosim/kiosk-04-tourism-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-04-tourism-540.webp 540w, /portfolio/jeju-onedosim/kiosk-04-tourism-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/05-transport": { src: "/portfolio/jeju-onedosim/kiosk-05-transport-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-05-transport-540.webp 540w, /portfolio/jeju-onedosim/kiosk-05-transport-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/06-faq": { src: "/portfolio/jeju-onedosim/kiosk-06-faq-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-06-faq-540.webp 540w, /portfolio/jeju-onedosim/kiosk-06-faq-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/07-downtown-map": { src: "/portfolio/jeju-onedosim/kiosk-07-downtown-map-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-07-downtown-map-540.webp 540w, /portfolio/jeju-onedosim/kiosk-07-downtown-map-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/kiosk/08-store-popup": { src: "/portfolio/jeju-onedosim/kiosk-08-store-popup-1080.webp", srcSet: "/portfolio/jeju-onedosim/kiosk-08-store-popup-540.webp 540w, /portfolio/jeju-onedosim/kiosk-08-store-popup-1080.webp 1080w", width: 1080, height: 1920 },
+  "jeju-onedosim/logo/association": { src: "/portfolio/jeju-onedosim/logo-association-320.webp", srcSet: "", width: 320, height: 71 },
+  "jeju-onedosim/tall/card-view": { src: "/portfolio/jeju-onedosim/tall-card-view-960.webp", srcSet: "/portfolio/jeju-onedosim/tall-card-view-480.webp 480w, /portfolio/jeju-onedosim/tall-card-view-960.webp 960w", width: 960, height: 1991 },
+  "jeju-onedosim/tall/lang-en": { src: "/portfolio/jeju-onedosim/tall-lang-en-960.webp", srcSet: "/portfolio/jeju-onedosim/tall-lang-en-480.webp 480w, /portfolio/jeju-onedosim/tall-lang-en-960.webp 960w", width: 960, height: 1992 },
+  "jeju-onedosim/tall/lang-ja": { src: "/portfolio/jeju-onedosim/tall-lang-ja-960.webp", srcSet: "/portfolio/jeju-onedosim/tall-lang-ja-480.webp 480w, /portfolio/jeju-onedosim/tall-lang-ja-960.webp 960w", width: 960, height: 1992 },
+  "jeju-onedosim/tall/lang-zh": { src: "/portfolio/jeju-onedosim/tall-lang-zh-960.webp", srcSet: "/portfolio/jeju-onedosim/tall-lang-zh-480.webp 480w, /portfolio/jeju-onedosim/tall-lang-zh-960.webp 960w", width: 960, height: 1992 },
+  "jeju-onedosim/tall/map-view": { src: "/portfolio/jeju-onedosim/tall-map-view-960.webp", srcSet: "/portfolio/jeju-onedosim/tall-map-view-480.webp 480w, /portfolio/jeju-onedosim/tall-map-view-960.webp 960w", width: 960, height: 1992 },
+  "jeju-onedosim/wide/overview": { src: "/portfolio/jeju-onedosim/wide-overview-1857.webp", srcSet: "/portfolio/jeju-onedosim/wide-overview-960.webp 960w, /portfolio/jeju-onedosim/wide-overview-1857.webp 1857w", width: 1857, height: 1811 },
+  "jeju-onedosim/wide/underground-map": { src: "/portfolio/jeju-onedosim/wide-underground-map-1920.webp", srcSet: "/portfolio/jeju-onedosim/wide-underground-map-960.webp 960w, /portfolio/jeju-onedosim/wide-underground-map-1920.webp 1920w", width: 1920, height: 1091 },
+  "ods/logo/ods": { src: "/portfolio/ods/logo-ods-320.webp", srcSet: "", width: 320, height: 106 },
+  "ods/wide/crack-map-3d": { src: "/portfolio/ods/wide-crack-map-3d-1920.webp", srcSet: "/portfolio/ods/wide-crack-map-3d-960.webp 960w, /portfolio/ods/wide-crack-map-3d-1920.webp 1920w", width: 1920, height: 975 },
+  "ods/wide/crack-survey-2d": { src: "/portfolio/ods/wide-crack-survey-2d-1920.webp", srcSet: "/portfolio/ods/wide-crack-survey-2d-960.webp 960w, /portfolio/ods/wide-crack-survey-2d-1920.webp 1920w", width: 1920, height: 1080 },
+  "ods/wide/report": { src: "/portfolio/ods/wide-report-542.webp", srcSet: "", width: 542, height: 367 },
+  "ods/wide/time-comparison": { src: "/portfolio/ods/wide-time-comparison-1920.webp", srcSet: "/portfolio/ods/wide-time-comparison-960.webp 960w, /portfolio/ods/wide-time-comparison-1920.webp 1920w", width: 1920, height: 1085 },
+  "stan/logo/stan": { src: "/portfolio/stan/logo-stan-256.webp", srcSet: "", width: 256, height: 256 },
+  "stan/wide/all-in-one": { src: "/portfolio/stan/wide-all-in-one-1920.webp", srcSet: "/portfolio/stan/wide-all-in-one-960.webp 960w, /portfolio/stan/wide-all-in-one-1920.webp 1920w", width: 1920, height: 1080 },
+} as const;
+
+export type PortfolioImageKey = keyof typeof PORTFOLIO_IMAGES;

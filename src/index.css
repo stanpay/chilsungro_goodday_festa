@@ -288,5 +288,81 @@ All colors MUST be HSL.
       transform: translate3d(0, var(--chatwoot-ios-layout-shift, 0px), 0) !important;
     }
   }
+
+  /* 회사 페이지(/about) — AboutLayout이 <html>에 about-page 클래스를 붙인다.
+     위의 규칙들은 제품 앱(지도·카드 목록)에 맞춘 것이라 읽는 문서인 회사 페이지에서는 되돌린다. */
+  html.about-page {
+    -ms-overflow-style: auto;
+    scrollbar-width: thin;
+    scrollbar-color: hsl(240 4% 46% / 0.45) transparent;
+  }
+
+  html.about-page::-webkit-scrollbar {
+    display: block;
+    width: 8px;
+  }
+
+  html.about-page::-webkit-scrollbar-thumb {
+    background-color: hsl(240 4% 46% / 0.45);
+    border-radius: 9999px;
+  }
+
+  /* 회사 페이지 전용 팔레트 — 제품 앱의 보라색 토큰을 무채색(잉크·회색)으로 덮어쓴다.
+     AboutLayout의 최상위 요소에 붙으므로 그 안의 shadcn 컴포넌트(Button 등)도 함께 바뀐다.
+     제품 앱(:root)의 색은 건드리지 않는다. 확대 보기 다이얼로그는 body로 포털되어
+     이 범위 밖이므로 그쪽은 흰색·검정만 쓴다. */
+  .about-theme {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 4%;
+
+    --primary: 240 6% 10%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 6% 10%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 44%;
+
+    --accent: 240 5% 96%;
+    --accent-foreground: 240 6% 10%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 240 6% 10%;
+
+    --radius: 0.75rem;
+
+    --shadow-card: 0 1px 2px hsl(240 10% 4% / 0.04);
+    --shadow-card-hover: 0 18px 40px -18px hsl(240 10% 4% / 0.22);
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .about-theme ::selection {
+    background: hsl(var(--foreground));
+    color: hsl(var(--background));
+  }
+
+  /* 본문 선택·복사와 핀치 확대를 허용한다. touch-action은 자식에서 다시 넓힐 수 없어 body에 건다. */
+  html.about-page body {
+    touch-action: auto;
+    user-select: text;
+    -webkit-user-select: text;
+    -webkit-touch-callout: default;
+  }
+
+  /* 채팅 버블은 서비스 고객센터용이고 하단 내비게이션 높이에 맞춰 떠 있다. 회사 페이지 문의는 이메일로 받는다. */
+  html.about-page #cw-bubble-holder,
+  html.about-page .woot-widget-bubble {
+    display: none !important;
+  }
 }
 
