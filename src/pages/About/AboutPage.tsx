@@ -1,4 +1,4 @@
-import { ArrowDown, Mail } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import ProjectCard from "@/components/about/ProjectCard";
 import { Button } from "@/components/ui/button";
@@ -9,6 +9,7 @@ import {
   KIND_LABEL,
   getProjects,
   type ProjectKind,
+  type ProjectLink,
 } from "@/lib/portfolio";
 import { ABOUT_CONTAINER } from "./AboutLayout";
 import { useDocumentTitle } from "./useDocumentTitle";
@@ -34,6 +35,26 @@ const SectionHeading = ({ title, aside }: { title: string; aside?: string }) => 
     <h2 className="text-3xl font-bold tracking-tight text-foreground md:text-4xl">{title}</h2>
     {aside && <p className="pb-1 text-sm text-muted-foreground">{aside}</p>}
   </div>
+);
+
+const HighlightLink = ({ link }: { link: ProjectLink }) => (
+  <a
+    href={link.href}
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() =>
+      trackCtaClick({
+        cta_id: link.id,
+        cta_name: link.label,
+        cta_location: "about_highlights",
+        cta_type: "external_link",
+      })
+    }
+    className="ml-2 inline-flex items-center gap-0.5 whitespace-nowrap text-sm font-medium text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+  >
+    {link.label}
+    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+  </a>
 );
 
 const AboutPage = () => {
@@ -131,7 +152,10 @@ const AboutPage = () => {
                 <span className="w-16 shrink-0 pt-0.5 font-mono text-sm tabular-nums text-muted-foreground">
                   {item.date}
                 </span>
-                <span className="break-keep text-[15px] leading-relaxed text-foreground">{item.text}</span>
+                <span className="break-keep text-[15px] leading-relaxed text-foreground">
+                  {item.text}
+                  {item.link && <HighlightLink link={item.link} />}
+                </span>
               </li>
             ))}
           </ul>

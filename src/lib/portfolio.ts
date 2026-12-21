@@ -102,10 +102,18 @@ export const COMPANY = {
 export type CompanyHighlight = {
   date: string;
   text: string;
+  /** 관련 기사·공지. 있으면 이력 옆에 링크를 붙인다 */
+  link?: ProjectLink;
 };
 
+const KAKAO_CLASS_AWARD_ARTICLE_URL = "https://www.kakaocorp.com/page/detail/12213";
+
 export const COMPANY_HIGHLIGHTS: CompanyHighlight[] = [
-  { date: "2026.12", text: "카카오 클래스 AI 비즈니스 실전 과정 우수상" },
+  {
+    date: "2026.12",
+    text: "카카오 클래스 AI 비즈니스 실전 과정 우수상",
+    link: { id: "about_kakao_class_award_article", label: "기사 보기", href: KAKAO_CLASS_AWARD_ARTICLE_URL },
+  },
   { date: "2026.10", text: "모두의 AI 실험실 AI 서비스 개발 프로젝트 선정 (과학기술정보통신부)" },
   { date: "2026.06", text: "학생 창업유망팀 300+ (U300+) 선정 (교육부)" },
   { date: "2026", text: "NH 애그테크 청년창업 캠퍼스 4기 최종 합격" },
@@ -186,6 +194,7 @@ const PROJECTS: PortfolioProject[] = [
     links: [
       { id: "farmassi_site", label: "바로가기", href: "https://farmassi.kr/demo" },
       { id: "farmassi_video", label: "기능 소개 영상", href: "https://youtu.be/ngx5-FdYqqs" },
+      { id: "farmassi_kakao_class_award_article", label: "수상 기사 보기", href: KAKAO_CLASS_AWARD_ARTICLE_URL },
     ],
   },
   {
@@ -201,9 +210,10 @@ const PROJECTS: PortfolioProject[] = [
     stack: ["OCR", "RAG 기반 AI 챗봇", "다국어 번역", "이용자 데이터 분석"],
     logo: "stan/logo/stan",
     cover: {
-      key: "stan/wide/all-in-one",
-      alt: "쿠폰 발급부터 결제까지 이어지는 Stan 올인원 솔루션 구성도",
       fit: "contain",
+      images: [
+        { key: "stan/wide/all-in-one", alt: "쿠폰 발급부터 결제까지 이어지는 Stan 올인원 솔루션 구성도" },
+      ],
     },
     sections: [
       {
