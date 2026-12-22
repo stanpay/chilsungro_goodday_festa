@@ -111,6 +111,10 @@ const KAKAO_CLASS_AWARD_ARTICLE_URL = "https://www.kakaocorp.com/page/detail/122
 export const COMPANY_HIGHLIGHTS: CompanyHighlight[] = [
   {
     date: "2026.12",
+    text: "모두의 AI 실험실 AI 서비스 개발 프로젝트 Top-Tier 선정 (과학기술정보통신부 · 팜어시)",
+  },
+  {
+    date: "2026.12",
     text: "카카오 클래스 AI 비즈니스 실전 과정 우수상",
     link: { id: "about_kakao_class_award_article", label: "기사 보기", href: KAKAO_CLASS_AWARD_ARTICLE_URL },
   },
@@ -143,6 +147,7 @@ const PROJECTS: PortfolioProject[] = [
     metricsNote:
       "처리 시간은 수기로 대행하던 때(적용 전)와 팜어시로 대행 운영한 때(적용 후)를 비교한 값입니다. 2026년 12월 기준.",
     highlights: [
+      "모두의 AI 실험실 AI 서비스 개발 프로젝트 Top-Tier 선정 (과학기술정보통신부, 2026.12)",
       "카카오 클래스 AI 비즈니스 실전 과정 우수상 (2026.12)",
       "NH 애그테크 청년창업 캠퍼스 4기 최종 합격 (2026)",
       "‘팜어시 Farmassi’ 상표 출원 (2026.08)",
